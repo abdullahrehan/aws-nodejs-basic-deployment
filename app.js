@@ -5,7 +5,7 @@ const app = express();
 app.get("/", (req, res) => {
   res.status(200).json({
     message: "AWS DevOps CI/CD Project",
-    version: "1.0.0",
+    version: "1.1.0",
     author: "Abdullah Rehan"
   });
 });
