@@ -57,7 +57,7 @@ jobs:
               iss: payload.iss,
               repository: payload.repository,
               ref: payload.ref
-            }, null, 2));F
+            }, null, 2));
 
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
