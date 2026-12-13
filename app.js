@@ -9,7 +9,7 @@ app.get("/", (req, res) => {
     author: "Abdullah Rehan"
   });
 });
-
+// Health check endpoint to monitor the application's health status
 app.get("/health", (req, res) => {
   res.status(200).json({
     status: "healthy",
